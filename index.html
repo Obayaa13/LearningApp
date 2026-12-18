@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearningApp | Learn Better</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">Learn<span>ing.</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#lessons">Lessons</a>
+      <a href="#practice">Practice</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <p class="tag">LEARN AT YOUR OWN PACE</p>
+        <h1>Understand more.<br><span>Learn better.</span></h1>
+        <p class="hero-text">
+          Difficult topics don't have to be difficult.
+          Learn through simple explanations, visuals and practice.
+        </p>
+        <a href="#lessons" class="main-button">Start learning</a>
+      </div>
+
+      <div class="hero-art">
+        <div class="book">📚</div>
+        <div class="floating">💡</div>
+        <div class="floating second">✏️</div>
+      </div>
+    </section>
+
+    <section class="lessons" id="lessons">
+      <p class="tag">YOUR CLASSROOM</p>
+      <h2>Choose a lesson</h2>
+      <p class="section-text">Let's start with a little Mathematics.</p>
+
+      <div class="lesson-card">
+        <div class="lesson-icon">➗</div>
+        <div class="lesson-info">
+          <p class="subject">MATHEMATICS</p>
+          <h3>Introduction to Algebra</h3>
+          <p>Discover variables, expressions and equations.</p>
+        </div>
+        <button id="startLesson">Start lesson →</button>
+      </div>
+    </section>
+
+    <section class="classroom" id="classroom">
+      <p class="tag">TODAY'S LESSON</p>
+      <h2>Introduction to Algebra</h2>
+
+      <div class="lesson-content">
+        <div class="explanation">
+          <h3>What is algebra?</h3>
+
+          <p id="explanationText">
+            Algebra is a part of Mathematics that uses letters
+            to represent unknown numbers.
+          </p>
+
+          <div class="example">
+            <p>For example:</p>
+            <h2>x + 3 = 8</h2>
+            <p>Here, x represents a number we don't know yet.</p>
+          </div>
+
+          <button class="confused-button" id="confusedButton">
+            🤔 I don't understand. Explain differently.
+          </button>
+
+          <button class="next-button" id="nextButton">
+            Show me another example →
+          </button>
+        </div>
+
+        <div class="visual">
+          <h3>Let's see it visually!</h3>
+          <p>Imagine x is a mystery box.</p>
+
+          <div class="visual-equation">
+            <div class="mystery-box">?</div>
+            <span>+</span>
+            <div class="number-box">3</div>
+            <span>=</span>
+            <div class="number-box result">8</div>
+          </div>
+
+          <p class="visual-caption">
+            What number belongs inside the mystery box?
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="practice" id="practice">
+      <p class="tag">TEST YOUR UNDERSTANDING</p>
+      <h2>Let's practise!</h2>
+      <p>If x + 3 = 8, what is the value of x?</p>
+
+      <div class="answers">
+        <button class="answer" data-answer="3">3</button>
+        <button class="answer" data-answer="5">5</button>
+        <button class="answer" data-answer="8">8</button>
+        <button class="answer" data-answer="11">11</button>
+      </div>
+
+      <p id="feedback">Choose your answer above.</p>
+      <button id="tryAgain" class="next-button">Try again</button>
+    </section>
+
+    <section class="progress">
+      <h2>Your learning journey</h2>
+      <p>Every lesson takes you one step further!</p>
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+      <p id="progressText">0% completed</p>
+    </section>
+  </main>
+
+  <footer>
+    <h3>LearningApp 💚</h3>
+    <p>Making learning easier, one lesson at a time.</p>
+    <p>© 2026 LearningApp</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
